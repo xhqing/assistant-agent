@@ -1,5 +1,11 @@
 # CHANGELOG
 
+### 变更（移除销售流水线与 LegalAgent 相关表述，2026-12-10）
+
+- **为什么改**：用户 2026-12-10 决定把 LegalAgent（Justin）与数字产品销售流水线六个 agent（ProductStrategistAgent / ProductProducerAgent / SiteBuilderAgent / GrowthMarketerAgent / DigiVendAgent / DataAnalystAgent）全部从全局注册表移除，项目本体退役。
+- **改了什么**：`AGENTS.md` 的工作原则、双语 README 的「职责」段删除销售流水线推荐与 Justin（LegalAgent）分工表述；合同与收款注明暂由用户本人把关。
+- **回归风险**：无——只改文档描述，不改工具与规则；全局注册表与 xhqing 名册已同批更新。
+
 ### 变更（移除 vscode-copy-anywhere 子项目，2026-12-09）
 
 - **为什么改**：用户 2026-12-09 决定将 4 个与 VSCode 相关的项目从全局注册表移除；`vscode-copy-anywhere` 随 VSCode 退役停用归档，本地仓库已删除（GitHub 保留存档）。
