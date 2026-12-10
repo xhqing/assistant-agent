@@ -1,5 +1,11 @@
 # CHANGELOG
 
+### 变更（移除 vscode-copy-anywhere 子项目，2026-12-09）
+
+- **为什么改**：用户 2026-12-09 决定将 4 个与 VSCode 相关的项目从全局注册表移除；`vscode-copy-anywhere` 随 VSCode 退役停用归档，本地仓库已删除（GitHub 保留存档）。
+- **改了什么**：`AGENTS.md` 子项目清单删除该条目，并在「已注销」节补一条说明；全局注册表与 xhqing 名册已同批更新。
+- **回归风险**：无——只删文档条目，不改代码；launchd 服务此前已停用。
+
 ### 新增（herdr-core 改进建议文档，2026-12-01）
 
 - **为什么改**：用户调研确认团队在「agent 编排 / 多 agent 协作 / 跨机调度」上已有三套实现（alma-swarm 走 Alma 私有服务、pi-intercom 走自架 broker + tmux + SSH、macmini 调度走 tmux），但没有一套基于 herdr-core 原生 API。用户要求把调研结论与改进建议落成文档，作为后续实施依据。
